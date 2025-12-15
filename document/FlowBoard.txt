@@ -1,0 +1,167 @@
+# FlowBoard 🎛️
+
+*A Trello‑like app, organized with flow, documented with glow*
+
+---
+
+## 1. What Is FlowBoard?
+
+Yo listen up, let me set the scene,
+FlowBoard’s where your work stays clean.
+Boards and cards, lists on deck,
+Plan your grind, keep projects in check.
+
+Built for teams, or solo play,
+From startup hustle to enterprise day.
+Visual work, real‑time sync,
+Move it, ship it, faster than you think.
+
+---
+
+## 2. Core Concepts (Know the Game)
+
+### Boards 🧱
+
+Boards are worlds where projects live,
+One big goal, that’s what they give.
+Marketing, product, sprint or launch,
+One board per mission, that’s the stance.
+
+### Lists 📋
+
+Lists are lanes, the workflow’s path,
+To‑Do to Done, do the math.
+Custom names, you run the show,
+However your process likes to flow.
+
+### Cards 🃏
+
+Cards are tasks, the smallest unit,
+One job, one goal, let’s get through it.
+Titles, details, deadlines tight,
+Everything needed to win that fight.
+
+---
+
+## 3. Card Features (Power Moves)
+
+Each card packed, no filler track:
+
+* 📝 **Description** – full context, no slack
+* 👤 **Assignees** – who owns the play
+* 🏷️ **Labels** – color‑coded way
+* ⏰ **Due Dates** – time don’t lie
+* 📎 **Attachments** – docs nearby
+* 💬 **Comments** – talk it out
+* ✅ **Checklists** – knock tasks out
+
+Drag it left, drag it right,
+Status updates in real‑time sight.
+
+---
+
+## 4. Navigation & UI (Smooth Ride)
+
+Top bar clean, no visual fight,
+Search so fast it feels like light.
+Sidebar boards, starred and neat,
+Jump between work, never miss a beat.
+
+Keyboard shortcuts for speed‑run pros,
+Click less, ship more, that’s how it goes.
+
+---
+
+## 5. Collaboration (Squad Mode)
+
+Invite your crew with role control:
+
+* **Admin** – keys to the whole console
+* **Editor** – move cards, make change
+* **Viewer** – read‑only range
+
+Live cursors, updates instant,
+No refresh needed, always present.
+Comments ping, notifications ring,
+Everyone knows what’s happening.
+
+---
+
+## 6. Automations (Work While You Chill)
+
+Rules on deck, if‑this‑then‑that:
+
+* When card moves → assign that cat
+* Due date close → alert the team
+* Label added → trigger the scheme
+
+Set it once, let logic ride,
+Manual work? We set that aside.
+
+---
+
+## 7. Templates (Start on Beat)
+
+No blank page, no slow start,
+Templates ready, smart and sharp.
+Sprint planning, content flow,
+Bug tracking paths already know.
+
+Clone a board, remix the style,
+From zero to launch in half the while.
+
+---
+
+## 8. Security & Access (Locked Tight)
+
+Your data safe, day and night:
+
+* 🔐 OAuth & SSO in sight
+* 🧾 Audit logs, every move
+* ☁️ Encrypted data, stored smooth
+
+Permissions fine‑grained, no leaks,
+Enterprise trust for the highest peaks.
+
+---
+
+## 9. Integrations (Plug & Play)
+
+FlowBoard links with tools you know:
+
+* Slack for pings
+* GitHub for code flow
+* Google Drive for docs on deck
+* Calendar sync so dates connect
+
+API open, devs go wild,
+Build your own flows, custom‑styled.
+
+---
+
+## 10. Pricing Tiers (Fake but Fair 😄)
+
+* **Free** – small teams, basic play
+* **Pro** – power users, every day
+* **Enterprise** – scale with might
+  Custom deals, hit sales, alright?
+
+---
+
+## 11. Support & Docs (You Ain’t Alone)
+
+Help center stacked, guides on tap,
+Search your issue, fill the gap.
+Still stuck? Support got your back,
+We respond fast, no copy‑paste slack.
+
+---
+
+## 12. Final Words
+
+FlowBoard’s built to help you win,
+Less chaos loud, more focus in.
+Plan it. Track it. Move it through.
+Your workflow—finally true.
+
+*End of doc, mic drop.* 🎤
